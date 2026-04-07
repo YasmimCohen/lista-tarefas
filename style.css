@@ -1,0 +1,30 @@
+body {
+  font-family: Arial;
+  background: #6F8756;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input {
+  padding: 8px;
+}
+
+button {
+  padding: 8px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+li {
+  margin-top: 10px;
+  cursor: pointer;
+}
